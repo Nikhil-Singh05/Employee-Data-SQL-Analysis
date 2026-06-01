@@ -1,0 +1,501 @@
+Emp_ID,Emp_Name,Dept & Role,Joining_Date,Contact_Info,Skills,Projects,Salary($),Remarks
+001,Robert Lopez,Finance-Accountant,02-04-2023,bshaw@gmail.com / (385)0482142,Java,Internal_R&D,$73295,Promoted last year
+002,Stacy Mitchell,HR - Manager,14-Aug-21,gregory65@gmail.com / +18335973719x1825,"Python, Negotiation","QA_V1, A101",$62890,Transferred to DevOps dept.
+003,Michelle Trujillo,Support - Helpdesk,11-02-2021,melissa67@yahoo.com & (620)8718126x03554,"Communication, Negotiation, Python",B205,$63436,Active
+004,Clarence Campbell Jr^,Support & Tech Support,30/01/2021,caitlinruiz@sanchez-ali.biz & 0010380693437,"Communication, Selenium",QA_V1,$81103,
+005,Heather Barr,HR & Manager,25.11.2023,jared90@hotmail.com & 0013260887706x04605,"Communication, Selenium",B205,$89432,Transferred to DevOps dept.
+006,Audrey Holmes,IT - DevOps,01-05-2021,grayrebecca@hotmail.com & (648)6955796x109,"Java, Negotiation","HR_Reform-2020, WestRegion",$49927,"Needs training, poor CRM adoption"
+007,John Maldonado,Support & Helpdesk,23-Nov-22,colelaura@rowe.biz ; 0012086796635x6562,"Testing, Negotiation, Audit","FY2021, WestRegion, T001",$77538,Transferred to DevOps dept.
+008,Scott Townsend,Support & Tech Support,2020/11/04,zjohnson@gmail.com ; (894)4572432,"Python, Selenium, Java",QA_V1,$79307,Transferred to DevOps dept.
+009,Thomas Roberts,HR - Manager,21.11.2023,cynthia60@hotmail.com & 0012923550054x145,Communication,"HR_Reform-2020, WestRegion, T001",$54154,Promoted last year
+010,Dr^ Francis Harding,Finance-Auditor,15-02-2022,ericksonjeffrey@gentry.info ; +19108581012x3693,"Python, Negotiation","FY2021, A101",$40176,Active
+011,Angela White,IT - Tester,13/09/2024,isherman@bowers.net ; 0019006151256x69512,"Testing, Negotiation, Python, CRM","Regression_1, QA_V1",$41510,Promoted last year
+012,Tyler Evans,HR - Manager,25-06-2022,csosa@hotmail.com / 1074161705,Testing,FY2021,$68726,Active
+013,Joseph Doyle,HR - Recruiter,2022/03/25,david68@thomas.biz & +16625512828x8875,"Audit, Java, CRM, Selenium","WestRegion, QA_V1",$78147,Active
+014,Julie Bauer,Sales & Manager,2023/10/06,sandra77@hoffman-madden.org / (017)2928742x07758,"Python, CRM","B205, FY2021",$54117,Transferred to DevOps dept.
+015,Gary Lane,IT-Developer,09-Oct-22,susan65@gmail.com & +16767149616x21551,"Java, CRM, Tally","FY2021, Internal_R&D",$70950,"Needs training, poor CRM adoption"
+016,Meredith Graham,HR & Recruiter,03.06.2023,dclark@yahoo.com ; 357.947.6913x69941,"Negotiation, Selenium, Audit, Python","B205, Internal_R&D",$71518,Transferred to DevOps dept.
+017,Yvonne Garcia,HR-Manager,26-08-2020,lopezbrenda@potter-mays.info / (380)4026482x4618,Testing,"WestRegion, QA_V1, Regression_1",$68901,Left in 2023#
+018,Richard Goodwin,IT & DevOps,2024/11/06,dharrison@gmail.com ; +13938883876x23212,"Tally, Excel, Testing",A101,$69869,
+019,Billy Tran,HR-Manager,2024/02/14,ejackson@miles-cervantes.com / 4594686653x9602,"Audit, CRM, Excel, Java",WestRegion,$43872,Active
+020,Justin Hobbs,Support - Helpdesk,08-May-21,taylorholly@gmail.com ; 0014114486372x36877,Selenium,"A101, B205",$75124,
+021,Misty Sanchez,Finance-Accountant,2024/10/13,williamsmith@walsh-martin.com / 378.769.9209,"CRM, Communication",WestRegion,$76184,
+022,Valerie Kim,Finance-Auditor,22-May-25,ryan20@ayers.com ; 2077122130x255,Communication,T001,$81429,Transferred to DevOps dept.
+023,Samuel Thompson,Finance - Accountant,23-Mar-22,sanderselizabeth@gmail.com / (229)8275452,"Java, Negotiation","Internal_R&D, T001, A101",$85205,Transferred to DevOps dept.
+024,Ashley Glover,Finance & Accountant,24-09-2021,kyle61@dominguez.com & 8677384214,"Tally, CRM",Regression_1,$86067,Transferred to DevOps dept.
+025,Shannon Parker,Support & Tech Support,24.07.2022,lewiselizabeth@gmail.com & (932)2211735,Audit,WestRegion,$86687,Active
+026,Taylor Diaz,Support - Helpdesk,23-07-2024,ryanrobertson@hotmail.com / 0019416612068x5929,"Communication, CRM, Excel","WestRegion, QA_V1, B205",$73473,Transferred to DevOps dept.
+027,Stacy Baker,Sales & Executive,2021/01/16,lewisjill@esparza-jensen.com / (079)5049775x03431,"Python, Excel, Audit, Testing","FY2021, B205, HR_Reform-2020",$87143,Active
+028,John Hall,HR & Recruiter,20/06/2023,ttorres@phillips-martinez.net ; 6684547425x1197,"CRM, Tally","WestRegion, Regression_1, T001",$77064,Active
+029,Brenda White,IT - Tester,28/06/2024,cookwilliam@gmail.com / +10415293767x1976,"Selenium, Java, Communication, Negotiation","B205, Regression_1",$68640,Promoted last year
+030,Aaron Webb,Finance - Auditor,21-Jan-23,elizabethvance@hotmail.com & +18271452333x97620,"Audit, Selenium",B205,$89732,Active
+031,Matthew Wilson,HR & Manager,19-12-2022,johnsonbrian@evans-garcia.com / +18517830675x023,"Python, Communication, Negotiation, Java","T001, A101, QA_V1",$49863,"Needs training, poor CRM adoption"
+032,Stephen Wood,Finance & Accountant,2022/06/26,christopher31@yahoo.com / +12883866527x983,CRM,"HR_Reform-2020, WestRegion, B205",$88674,Active
+033,Joseph Lopez,Support & Tech Support,20-01-2025,michaelgreene@gmail.com ; 0018895113062,"Tally, Communication, Testing",QA_V1,$82119,
+034,Jimmy Richardson,Support & Helpdesk,18.04.2021,christopherwilliams@torres-lambert.com ; 6204133524x5493,"Audit, Java","T001, FY2021",$55916,
+035,Kyle Torres,Finance - Accountant,19-05-2023,timothythornton@hotmail.com & 048.886.4767x88290,"CRM, Testing, Java, Python","WestRegion, QA_V1, FY2021",$66303,"Needs training, poor CRM adoption"
+036,Danielle Lucero MD,HR & Manager,09/01/2022,morgansarah@yahoo.com ; 0016746077307,Python,QA_V1,$82635,Transferred to DevOps dept.
+037,Gregory Flores,IT - Developer,22/06/2024,gclark@hotmail.com / 0019420322941x09146,"CRM, Selenium","HR_Reform-2020, FY2021",$57623,Active
+038,Melissa Gonzalez,HR - Manager,24-Sep-24,theresa25@anderson-spence.com / 0018404947928x45941,"Java, Testing","T001, A101, FY2021",$40240,Transferred to DevOps dept.
+039,Christine Brennan,Support-Tech Support,20.07.2021,campbelldenise@morgan.com / 0244183757x5774,"Audit, CRM, Selenium, Java","Regression_1, T001, QA_V1",$45326,Active
+040,Julie White,Sales & Executive,31/08/2021,tiffanyrobinson@yahoo.com ; +17137199437,"Testing, Communication",T001,$89143,Active
+041,Jacqueline Sanders,IT - DevOps,11.01.2024,ngomez@jackson.biz ; 957.401.2259x0278,"Audit, CRM, Java",FY2021,$80351,Transferred to DevOps dept.
+042,Maria Velazquez,IT - Tester,19.02.2022,vincentboyd@gmail.com / 101.614.1242,"Audit, Java, Communication, Excel","Internal_R&D, QA_V1",$61199,Left in 2023#
+043,Charles Harris,HR & Recruiter,2020/12/26,jose66@doyle.com / 900.908.4816,"Selenium, Negotiation, Python",Internal_R&D,$83352,"Needs training, poor CRM adoption"
+044,Michael Camacho,Sales-Executive,09-Feb-23,aaronnunez@ibarra.com / 575.364.5483,"Selenium, Python, Negotiation, CRM","HR_Reform-2020, T001, QA_V1",$86496,Active
+045,Mary Johnson,Support & Tech Support,13-Sep-22,andreaeverett@yahoo.com / +18402047167x77231,"Testing, Communication",WestRegion,$60082,Transferred to DevOps dept.
+046,Christopher Morgan,Support & Tech Support,2022/03/28,ewheeler@yahoo.com ; 765.614.4030x2953,"Negotiation, Selenium","A101, B205, QA_V1",$79960,Transferred to DevOps dept.
+047,Sergio Watts,IT & DevOps,2021/10/20,ramirezmary@rogers-williams.com / +18116981254x800,"Java, Selenium, Excel, Audit","WestRegion, A101",$48899,
+048,Jennifer Young,Support - Tech Support,2022/04/03,vegadevin@mcmillan.com & +19457381141,"Communication, Excel",QA_V1,$61371,"Needs training, poor CRM adoption"
+049,Terri Fletcher,HR - Recruiter,2025/01/20,angela95@garcia-chung.com & 545.202.0115x6041,"Python, Audit","Internal_R&D, A101, B205",$79585,
+050,Jon Clark,HR & Manager,30/10/2020,grimesjonathan@zhang.net ; (409)4851787,Testing,B205,$64928,"Needs training, poor CRM adoption"
+051,Hayden Adams,IT & DevOps,30-Nov-20,acooper@hamilton.com / 5127287847x8207,"CRM, Negotiation, Testing","FY2021, HR_Reform-2020, Internal_R&D",$65631,Active
+052,Michael Dodson,IT & Developer,24-Apr-21,maxwell07@yahoo.com / 820.209.6253,"Selenium, CRM, Excel",A101,$59954,Left in 2023#
+053,Karen Odonnell,IT & Developer,2025/05/29,martinezjames@hotmail.com / +12886330427x60430,"Selenium, CRM, Python, Negotiation",HR_Reform-2020,$57453,Transferred to DevOps dept.
+054,Travis Quinn,Finance-Auditor,2024/07/08,julie55@hotmail.com & 117.344.1143,"Excel, Tally","HR_Reform-2020, A101, WestRegion",$60835,Promoted last year
+055,Sean Garcia,Sales-Executive,20-Apr-23,mitchellryan@thompson.org & 1943449962,"CRM, Negotiation, Audit","A101, QA_V1, FY2021",$59999,
+056,Tonya Ibarra,HR & Manager,10-05-2025,mcintoshedward@yahoo.com & (687)1425783,Testing,"HR_Reform-2020, T001, WestRegion",$60546,Active
+057,Rebecca Fisher,Support - Tech Support,19/04/2021,williamhernandez@yahoo.com & +11401353493x239,"Python, Selenium, Testing","HR_Reform-2020, Internal_R&D, FY2021",$71199,
+058,Jim Jackson,IT-Tester,2022/06/07,keith75@hotmail.com / 033.191.1078,"Communication, Testing","A101, WestRegion, T001",$80783,Left in 2023#
+059,Erin Jensen,Support & Helpdesk,05-Mar-24,amyryan@hotmail.com / 4143321372,"Negotiation, Excel, CRM","B205, WestRegion, Regression_1",$73353,Transferred to DevOps dept.
+060,Paul Lyons,IT - DevOps,22-Apr-24,scottmiller@barber.com ; 1904423857,"Negotiation, Tally, Python, Communication","WestRegion, QA_V1",$88316,Promoted last year
+061,Dr^ Michael Richardson,Support-Helpdesk,08.10.2023,josephmegan@gmail.com / 824.731.0434x4678,Negotiation,"Internal_R&D, A101, WestRegion",$87365,Promoted last year
+062,Jose Collins,IT - Tester,11-Nov-24,changtoni@hernandez.info / 7584083458,"CRM, Testing, Python","QA_V1, FY2021",$46402,
+063,Benjamin Todd,HR & Manager,2024/01/05,tyler34@jones.org & 439.654.7099x3251,"Selenium, CRM, Testing, Tally","A101, Internal_R&D",$69892,Left in 2023#
+064,Ashley Roberts,Sales & Manager,01-Feb-23,udavid@yahoo.com ; +17281039825x368,"CRM, Java, Communication, Tally",B205,$74436,Left in 2023#
+065,Sharon Johns,Finance-Auditor,2025/06/17,aliciasims@lopez-taylor.com / 3071259343,"Negotiation, Tally",Internal_R&D,$78865,Left in 2023#
+066,Michelle Velazquez,Support - Helpdesk,03.11.2021,zamoraholly@lopez-gallegos.biz & (722)4922396x55209,"Excel, Python, Communication",Regression_1,$77399,Left in 2023#
+067,Alejandro Gibson,Support & Tech Support,2021/08/09,ncampbell@gmail.com ; 206.576.1518,"Python, Communication","HR_Reform-2020, T001",$78404,Transferred to DevOps dept.
+068,David Morgan,Finance & Auditor,21-Mar-25,samantha73@wright.info ; 017.458.1192x88799,"Negotiation, Audit, Tally, Testing",FY2021,$64692,Active
+069,Wyatt Jennings,Sales & Manager,2024/10/08,briansimpson@smith.biz / +17866464358,"Audit, Negotiation, Python",FY2021,$42302,Transferred to DevOps dept.
+070,Megan Thomas,IT & Tester,07-Nov-24,fbrown@yates.net ; +13653148982,"Communication, Audit","HR_Reform-2020, FY2021, WestRegion",$42648,Promoted last year
+071,William Thompson,IT-DevOps,23.08.2022,greendavid@garza-davis.com ; 0010233332143x576,Communication,"A101, Regression_1",$88539,
+072,Gary Stafford,IT - DevOps,19-01-2023,daniel16@williams.com & 8809058142x94827,Tally,"HR_Reform-2020, Regression_1, B205",$58888,Transferred to DevOps dept.
+073,Sherri Mcconnell,Sales - Manager,10-Dec-23,reyesandrew@gmail.com ; 0015541845923x6426,"Communication, Java","Internal_R&D, A101, HR_Reform-2020",$67155,
+074,Jeffrey Gill,IT-Tester,2020/08/16,caldwelldonald@douglas.info & 570.368.6251x6492,"CRM, Selenium, Tally","B205, Internal_R&D, HR_Reform-2020",$66219,
+075,Amanda Adams,Sales & Executive,2023/12/14,phillip00@yahoo.com & 338.931.9816,"Communication, Excel","B205, Internal_R&D",$81976,"Needs training, poor CRM adoption"
+076,Vincent Terrell,Finance - Accountant,08/11/2022,scisneros@conrad.com / 0016587435618,Negotiation,"HR_Reform-2020, WestRegion, A101",$83406,
+077,Mark Chan,HR & Manager,20.10.2022,george24@gray-washington.org / +10036656038x9751,"Negotiation, Audit, Python",A101,$75857,Active
+078,Kathryn Martinez,Finance & Accountant,01/04/2025,justinramirez@jensen.com & 0322967657,"Python, CRM, Communication","QA_V1, A101",$47028,Active
+079,James Anderson,Finance - Accountant,17.05.2021,erica67@brown.net & 0019123486061x408,"Java, CRM, Tally","A101, T001, B205",$52018,Left in 2023#
+080,Joyce Bailey,IT-Tester,30-Aug-20,russomelissa@gmail.com ; 0010754230996,"Testing, Selenium","WestRegion, FY2021",$68388,
+081,Robert Vargas,IT - Developer,06-12-2022,jasmine49@robinson.com / 925.302.3090x2625,"Excel, Java, Testing","T001, A101",$84508,"Needs training, poor CRM adoption"
+082,Melissa Mcdonald,IT & DevOps,22.07.2022,maryrodriguez@cole-tanner.com / +14816789270,"CRM, Communication, Tally, Excel",A101,$62765,Transferred to DevOps dept.
+083,Melinda Ellis,Sales & Manager,2022/12/05,rosescott@hotmail.com & 3366377344,"Tally, Communication, Testing, Negotiation","B205, HR_Reform-2020",$74721,Active
+084,Tiffany White,Support & Helpdesk,11-Oct-20,misty16@yahoo.com & +18833780443x7631,"Audit, CRM, Testing, Python","T001, HR_Reform-2020, FY2021",$53870,Promoted last year
+085,Christopher Bryant,IT-Developer,06/07/2025,kbass@hotmail.com ; 0014971087026x74748,"Selenium, Python","T001, QA_V1",$54143,Promoted last year
+086,Daniel Vargas,IT - Tester,01/04/2023,rjones@hotmail.com ; (099)1846420x18848,Testing,"T001, B205",$53695,Left in 2023#
+087,Benjamin Davies,Finance - Accountant,22-Nov-22,snichols@yahoo.com ; 0011770463070x1967,"Testing, Selenium",Internal_R&D,$68881,"Needs training, poor CRM adoption"
+088,Justin Stevens,Finance & Accountant,13-11-2024,melanie01@rojas-liu.net & 486.280.2756x901,"Excel, Audit","Internal_R&D, HR_Reform-2020, Regression_1",$66262,Promoted last year
+089,Virginia Evans,Support-Tech Support,30-09-2023,amandamorgan@garrison.info ; 0013669929515x929,"Audit, Java, CRM",A101,$88302,"Needs training, poor CRM adoption"
+090,Michelle Hernandez,Support - Tech Support,17-Oct-23,egarrett@hotmail.com & 983.788.5100,"Testing, Tally","T001, B205",$65023,Active
+091,Kristy Cooper,Finance & Accountant,26-Jan-23,uromero@hotmail.com & 0010354965280,"Excel, Selenium, Tally",QA_V1,$51925,Promoted last year
+092,Kelly Williams,Support - Helpdesk,03-04-2025,wesley57@yahoo.com ; 8342395703,"Tally, Audit, CRM, Negotiation",QA_V1,$78258,
+093,Adam Thompson,Support-Tech Support,19-11-2024,jimenezgerald@daniels.com & 0016703434046x597,"Selenium, Negotiation, CRM, Communication","WestRegion, T001, FY2021",$71255,
+094,Ashley Jenkins,HR & Manager,12-Nov-22,kayla55@bell.com / 0960344952x27839,"Audit, Negotiation, Excel","WestRegion, A101, QA_V1",$88293,Transferred to DevOps dept.
+095,Stephanie Johnson,Sales - Manager,25-01-2023,christina67@allen-delacruz.com / 395.373.1657,"Python, Audit, Testing, Excel","QA_V1, HR_Reform-2020, B205",$43227,Active
+096,Taylor Murphy,Sales-Executive,04/11/2021,uharris@gmail.com & 888.128.8463x86215,"Communication, Java, Negotiation, Audit",HR_Reform-2020,$79624,Active
+097,Ralph Burgess,HR-Manager,10-Dec-24,ameyer@anderson.info ; 0013766569195x0723,"Audit, Selenium",Regression_1,$77293,Promoted last year
+098,Jessica Charles,HR - Recruiter,16.08.2023,christine68@chaney.org / +18937484047x679,"CRM, Python","WestRegion, HR_Reform-2020, QA_V1",$83363,Left in 2023#
+099,Paul Davila,HR-Manager,2020/10/08,kevin91@yahoo.com ; (219)8905774,"Tally, Python","B205, T001",$72717,Transferred to DevOps dept.
+100,Joshua Howard,Support - Tech Support,06-03-2024,dunnamanda@patterson-washington.com / 682.168.0110x1222,"Communication, Excel, Tally, Selenium","HR_Reform-2020, T001",$84831,
+101,Maria Green,Support - Tech Support,2021/06/13,nsims@bauer.com / 0015790930923x71598,"Communication, Testing","WestRegion, B205, A101",$76800,Active
+102,John Kelly,HR-Manager,18.10.2022,morrisonjessica@yahoo.com & 6670796708,"Java, Tally, Audit",WestRegion,$61481,Promoted last year
+103,Mark Brown,IT & Tester,2020/07/16,qdavis@dillon.com & (283)0324340,"CRM, Testing, Python","FY2021, B205, QA_V1",$49442,Left in 2023#
+104,Vicki Lewis,IT & DevOps,05-Aug-23,christopherelliott@gmail.com ; 0011566349524,"Selenium, Java, Excel","WestRegion, FY2021, Regression_1",$85436,
+105,Heather Casey,Finance - Accountant,2022/07/05,lisawilliams@evans.info ; +14392478365x2174,"CRM, Audit, Negotiation","HR_Reform-2020, Internal_R&D, QA_V1",$44734,Active
+106,Thomas Gordon,Sales-Manager,13.02.2024,johnsonwilliam@sparks.com & 2774711077x949,"Java, Excel, Tally","T001, A101",$83176,"Needs training, poor CRM adoption"
+107,Heidi Lee,Finance & Accountant,03/12/2021,christopher66@hotmail.com / 5043132548,"Testing, Communication, CRM, Excel","QA_V1, FY2021",$70132,Transferred to DevOps dept.
+108,Felicia Campbell,HR & Recruiter,12-Aug-21,geoffreydean@crosby-smith.info ; 076.031.2977x59605,"Negotiation, CRM, Tally",B205,$73526,Left in 2023#
+109,Andrea Martinez,IT-DevOps,2024/05/17,heidimartin@hotmail.com ; 765.226.3562,"Negotiation, Audit, Selenium","FY2021, Regression_1",$88364,Transferred to DevOps dept.
+110,Benjamin Meadows,IT - Developer,2022/09/05,jerryvillarreal@hotmail.com ; 8178607258x04482,Negotiation,A101,$40228,Promoted last year
+111,Jeffrey Bonilla,HR - Manager,16/10/2024,morgannielsen@hotmail.com ; (036)0542465x231,"Selenium, Java","Regression_1, B205, QA_V1",$78922,
+112,Angela Santos,Sales-Executive,03.04.2022,jason00@holland.com / (938)2857035x838,"Java, Tally, Negotiation","T001, QA_V1, FY2021",$69093,Transferred to DevOps dept.
+113,Sarah Wright,IT - Developer,25/04/2023,jacobwebb@yahoo.com / +12787852976x12974,"Python, CRM",B205,$47932,"Needs training, poor CRM adoption"
+114,Daniel Cook,Sales & Executive,07.05.2023,catherine54@hotmail.com & (615)6920890,"Negotiation, Selenium, Testing, Java","WestRegion, FY2021",$50704,Transferred to DevOps dept.
+115,Steven Kelly,HR - Manager,22.05.2022,zmartin@hotmail.com ; 0100446258x5956,"Negotiation, Audit, CRM","B205, FY2021",$42416,Active
+116,Nancy Love,Support-Helpdesk,15.11.2020,nbarnes@chavez.net ; +10191472992x0581,"Communication, Negotiation, Audit","HR_Reform-2020, T001, Internal_R&D",$44619,"Needs training, poor CRM adoption"
+117,Bryan Arellano,IT & Developer,02/03/2022,mthompson@brown.com / 389.830.6978,Java,"Internal_R&D, WestRegion, T001",$45152,"Needs training, poor CRM adoption"
+118,Jill Chavez,IT - DevOps,26/02/2024,lisa71@huang-simmons.com / +10563993961x08005,"Python, CRM, Excel, Java","T001, Internal_R&D",$53447,Transferred to DevOps dept.
+119,Michele Rhodes,IT - Tester,25/05/2023,shawnflores@gmail.com / 0281324832x7790,"Excel, Audit, Testing, Selenium",Internal_R&D,$67806,Promoted last year
+120,Sean Gomez,Sales & Manager,2022/12/15,kevin50@hotmail.com / 8438649379,Audit,"A101, T001, Internal_R&D",$48520,"Needs training, poor CRM adoption"
+121,Emily Bailey,Finance-Auditor,31-Jul-23,tyler64@hicks.com / +12363801163x7278,"Excel, Tally, Audit","A101, Regression_1",$53307,Promoted last year
+122,Diana Johns,IT & DevOps,02-Nov-20,kevinduarte@martin.info ; 4089741377,Tally,"Internal_R&D, QA_V1",$57241,Active
+123,Catherine Newton,HR-Manager,19-Mar-25,ubell@hotmail.com / +12525949439x62300,"CRM, Communication, Negotiation, Tally","Regression_1, HR_Reform-2020, Internal_R&D",$51064,Transferred to DevOps dept.
+124,Jesse Webb,IT - Developer,13-Mar-25,psmith@ramos-liu.com ; (865)7917348,"Testing, Python, Tally, Audit","A101, FY2021",$67624,"Needs training, poor CRM adoption"
+125,Mrs Victoria Perry,HR-Manager,2023/08/16,nthornton@gmail.com & 1484846429x1139,"Audit, Negotiation","B205, Regression_1",$60813,
+126,Nancy Cruz MD,Sales-Manager,2025/01/20,ppowell@andrade-davis.com ; +12985333203x601,"Tally, Java",FY2021,$89602,
+127,Gina Wright,IT & Developer,08/02/2024,kelly99@sullivan-gray.com ; 0012522514968,Python,"Internal_R&D, QA_V1, Regression_1",$87293,
+128,Sarah Hayden,HR & Manager,05.02.2024,tyler28@obrien-garcia.com / 1120189169,"Tally, Selenium, Python, Java","Internal_R&D, FY2021, A101",$44168,Active
+129,Matthew Grant,HR-Recruiter,07-01-2021,jacobdalton@morris-raymond.net ; +16084946908x853,"Testing, Negotiation, Audit, Communication","WestRegion, QA_V1, FY2021",$87908,Active
+130,James Rice,Support-Helpdesk,22/08/2023,coreybarrett@yahoo.com ; 0017062855864x6046,"CRM, Selenium","FY2021, HR_Reform-2020",$68865,Left in 2023#
+131,David Gonzalez,Finance - Auditor,2022/11/28,keith80@yahoo.com & 6004513185x2083,Negotiation,"FY2021, HR_Reform-2020, Regression_1",$59540,Transferred to DevOps dept.
+132,Matthew Johnson,Sales & Executive,27-Aug-22,mark83@shelton-fleming.info ; 6723602228x3370,"Selenium, Java, Python, Excel","T001, FY2021, QA_V1",$83119,Promoted last year
+133,Caitlyn Hill,IT & Tester,13-11-2024,cmorris@cowan.net / 570.602.9534,"Excel, CRM","B205, FY2021, Internal_R&D",$70804,Left in 2023#
+134,Robert Pierce,Finance-Auditor,28-Oct-21,jarvischeryl@sanders-matthews.com / 8614952890x2694,"Negotiation, Excel, Selenium, Python","Regression_1, Internal_R&D",$69290,Promoted last year
+135,Lisa Medina,Finance & Accountant,11.03.2025,nixonsandra@gmail.com ; +15286658755,"Communication, Tally","A101, B205",$88580,
+136,Kayla Leon,IT & DevOps,29.10.2021,melissa72@rangel.net / 0019251135179x928,"Audit, Selenium, Testing","A101, QA_V1, WestRegion",$84980,Active
+137,George Diaz,Finance - Accountant,07.01.2022,qjordan@yahoo.com & 8056548852,"Audit, CRM",QA_V1,$63878,Left in 2023#
+138,Amanda Hardy,Support & Helpdesk,18-Sep-24,sarahballard@gmail.com & 0884228349,"CRM, Tally","A101, Regression_1, Internal_R&D",$43520,
+139,Holly Dixon,IT - Developer,20-Nov-20,mccoydean@hotmail.com & +13819439918x91289,"Testing, Python, CRM, Selenium",T001,$62406,Active
+140,Morgan Schroeder,Finance - Accountant,21.10.2024,qmccall@yahoo.com ; 863.212.9225x029,"Excel, Tally","WestRegion, T001, HR_Reform-2020",$59033,
+141,Elizabeth Mcintosh,Sales-Manager,02-08-2022,harrisjessica@brock.net ; 9030877833,Negotiation,"HR_Reform-2020, B205, A101",$71625,Promoted last year
+142,Todd Cooper,Sales - Executive,20-08-2024,tylerwebster@hotmail.com ; 0015090534318,Selenium,"A101, WestRegion, FY2021",$87805,"Needs training, poor CRM adoption"
+143,Emily Wilcox,HR & Manager,05-07-2022,meyerschelsea@conner.info ; 0016828017929,"CRM, Selenium, Tally, Excel",FY2021,$69664,Active
+144,Jamie Garcia,IT-Tester,30.12.2020,davissydney@mccoy.com ; 0806105743x81908,"Java, Python, Selenium","T001, B205",$50506,Transferred to DevOps dept.
+145,James Johnson,Support-Tech Support,05/05/2023,tinasullivan@yahoo.com ; 040.914.5511,"Java, Excel",B205,$84752,"Needs training, poor CRM adoption"
+146,Sarah Hudson,Sales-Executive,12.10.2020,salazartimothy@yahoo.com / +13013513383x15050,"Testing, Tally, CRM, Excel","Internal_R&D, WestRegion",$85086,Active
+147,Patricia Knox,Finance & Auditor,15-Apr-21,eddie83@terry.biz / 7797239270x21688,"Java, Python, Communication",Regression_1,$76796,Active
+148,Pamela Johnson,IT & Tester,19-01-2022,santanatyrone@gmail.com ; 9892387750,Tally,FY2021,$70349,Promoted last year
+149,Mary Tucker,HR-Recruiter,2025/01/08,robert22@yahoo.com & (571)6167332x25889,"Excel, Selenium, CRM","Internal_R&D, FY2021, WestRegion",$66537,Left in 2023#
+150,Tammie Mccarthy,Sales - Executive,08-Feb-24,kelly94@rojas-lopez.info / 052.089.9253x051,Communication,"HR_Reform-2020, T001",$60098,"Needs training, poor CRM adoption"
+151,Samantha Perkins,Sales & Executive,2022/03/26,michael59@yahoo.com / 6404590864,"Excel, Testing, Java, Audit","Regression_1, QA_V1, HR_Reform-2020",$56131,Transferred to DevOps dept.
+152,David Martinez,Finance & Accountant,07-Aug-22,patrickjessica@hotmail.com & +18285772759x936,"Communication, Negotiation",B205,$62211,Active
+153,Robert Bell,Sales-Executive,03-Apr-23,nowens@yahoo.com / 420.392.4575,Communication,"WestRegion, B205, T001",$54833,Transferred to DevOps dept.
+154,Monica Gillespie DDS,Support-Helpdesk,26-03-2024,stoutcody@yahoo.com ; 6567960119,"Tally, Python, Selenium, CRM","A101, HR_Reform-2020, WestRegion",$44978,"Needs training, poor CRM adoption"
+155,Alison Nichols,Sales - Executive,2020/10/20,tonicarter@hotmail.com / 5156267794,"Tally, Excel, Audit","HR_Reform-2020, FY2021",$49308,Transferred to DevOps dept.
+156,Terry Smith,Support & Helpdesk,26.08.2021,vbrown@hotmail.com & 125.594.2106x9953,"CRM, Negotiation, Communication","Internal_R&D, QA_V1",$59972,Transferred to DevOps dept.
+157,Ashley Adkins,Finance-Auditor,10/01/2025,stewartjames@harper.com / 9156414516x50459,Java,"B205, T001, HR_Reform-2020",$84138,Transferred to DevOps dept.
+158,Harold Stewart,Sales-Executive,2023/02/24,wsmith@porter.com / 0943904318,Java,B205,$64470,Active
+159,Richard Davis,IT-Developer,26.03.2021,jonathan32@hotmail.com ; +13327640058x752,"CRM, Java, Audit, Communication",QA_V1,$69256,Promoted last year
+160,Angela Miller,Sales - Manager,17.10.2021,john27@gilmore-mclaughlin.info & 6598254672,Negotiation,"Regression_1, B205",$66341,Left in 2023#
+161,Tiffany Terrell,Support & Tech Support,21.03.2022,shahbryan@cooke.com & 1392630304,"Selenium, Java, Communication",HR_Reform-2020,$67484,Active
+162,Stephanie Anderson,Support-Tech Support,02-Jan-22,fmiller@hill-higgins.com & (773)3092662x32192,"Selenium, Python","A101, T001",$83200,
+163,Katie Rodriguez,HR-Manager,19.01.2022,scruz@park.org & (054)2032359x17695,"Testing, CRM, Selenium, Java","HR_Reform-2020, T001",$43787,Promoted last year
+164,Thomas Smith,Finance-Accountant,09/11/2021,sowens@yahoo.com ; (376)4681617x4937,Java,WestRegion,$78542,Left in 2023#
+165,Christina Sanders,Finance & Accountant,14.02.2025,zacharywood@yahoo.com / 022.567.7366,"Tally, CRM, Testing, Java","WestRegion, FY2021, Regression_1",$74098,"Needs training, poor CRM adoption"
+166,Alyssa Cook,Sales-Executive,11-Jun-22,atkinsshelley@price.com / 0019455256737x868,Excel,"Regression_1, HR_Reform-2020, Internal_R&D",$52970,Active
+167,Elizabeth Mullins,IT & DevOps,02.08.2021,charlotte84@wright-garner.com / (759)2226240x2038,Audit,"HR_Reform-2020, Internal_R&D, B205",$65798,Active
+168,Natasha Williams,Support & Tech Support,2023/02/05,justinrogers@johnson.com ; 0012337412768,CRM,"T001, A101",$40745,Transferred to DevOps dept.
+169,Michelle Davis PhD,Finance - Accountant,2023/01/19,trevor49@yahoo.com & 913.179.5177x111,"Java, Selenium, CRM, Negotiation","QA_V1, FY2021",$87993,Transferred to DevOps dept.
+170,Angel Thornton,Finance-Accountant,28-May-22,douglas26@wallace.com & 8888558372,"Negotiation, Java, Communication, CRM",QA_V1,$86821,
+171,Lucas Gilbert,Sales & Manager,2024/07/26,vlee@yahoo.com / 7277342173x60172,"Java, Excel, CRM","HR_Reform-2020, Regression_1",$58430,
+172,Janet Krueger,Support & Tech Support,19.03.2025,catherinehoward@bird-warner.com / 0015116318429x272,Tally,"WestRegion, HR_Reform-2020, QA_V1",$63862,
+173,Leroy Allison,Sales-Manager,30/04/2022,kylesoto@gmail.com & 3123249473,"Selenium, Testing","A101, B205, HR_Reform-2020",$45898,
+174,Joseph Ramsey,Support - Tech Support,2020/11/06,russell26@gmail.com & 0016583492795x94023,"Communication, Audit, CRM, Java","B205, HR_Reform-2020",$57546,Active
+175,Paul Murphy,HR-Manager,06.05.2025,dhayes@hotmail.com / 8578187527,"Negotiation, CRM","QA_V1, B205",$56056,Transferred to DevOps dept.
+176,Mr^ Brent Duncan,Sales & Executive,30-Jul-24,marcus79@campbell-logan.com / (538)8365405x4212,"CRM, Python",FY2021,$80743,"Needs training, poor CRM adoption"
+177,Jeffrey Santos,IT-Developer,02/06/2023,byrdgary@riley.org & 0015146368870,"Python, Communication, Audit, CRM",WestRegion,$41892,Transferred to DevOps dept.
+178,Beth Davis,Finance-Auditor,2022/05/28,robertruiz@alexander-edwards.biz & 0019978865121x2336,"Audit, CRM","T001, WestRegion",$56487,"Needs training, poor CRM adoption"
+179,Phillip Combs,Finance - Accountant,08/10/2023,jbass@williams.com ; 3081946274,Audit,A101,$41571,Promoted last year
+180,Johnny Cohen Jr#,IT - Tester,25-Jan-25,betty06@mcgee.biz / 151.862.5903,Tally,"Internal_R&D, T001",$86192,Left in 2023#
+181,Vincent Johnson,Support-Helpdesk,03/10/2023,jfields@arellano.biz / 716.177.2918x22073,"Java, Selenium",A101,$57811,Transferred to DevOps dept.
+182,Tara Navarro,HR - Recruiter,03/04/2025,grace61@nicholson.com ; +16191541614x27737,"Communication, Excel","B205, Internal_R&D, WestRegion",$85583,Promoted last year
+183,Brian Odom,IT - Developer,27-Mar-25,gmorrison@hotmail.com & (839)6470449x561,Communication,"B205, WestRegion",$73127,Promoted last year
+184,John Francis,Sales-Manager,12/04/2024,donald98@hotmail.com ; (128)7196554,Tally,"HR_Reform-2020, Internal_R&D",$74130,
+185,Jessica Harris,Finance-Accountant,2021/03/03,lewisamanda@yahoo.com & 0710806698,"Audit, CRM",WestRegion,$55912,"Needs training, poor CRM adoption"
+186,Christopher Underwood,Support - Helpdesk,15-10-2022,martingoodman@chang.net ; 0017745373730x339,"Negotiation, Testing","B205, QA_V1, HR_Reform-2020",$62800,
+187,Ms Martha Matthews,Sales - Executive,17-Jul-23,tammy58@hotmail.com / 7335357525x9890,"Audit, CRM","QA_V1, T001",$86119,Active
+188,Susan Reese,Support - Tech Support,12.01.2023,opierce@hotmail.com & 311.197.9373x979,"Selenium, Tally, Communication","Regression_1, HR_Reform-2020",$64111,Active
+189,Amy Willis,Support-Tech Support,14-Jan-21,joseph92@yahoo.com ; (984)5935003,"Selenium, Negotiation","FY2021, Regression_1",$65497,
+190,Matthew Richards,Support-Tech Support,22.11.2023,jesus75@gmail.com & (506)6574939,Java,Regression_1,$67130,Promoted last year
+191,Dawn Stephens,HR-Recruiter,25.05.2022,esmith@brown.com / 6465382013x36564,"Audit, Excel, Communication","B205, HR_Reform-2020",$83533,Active
+192,Desiree Waller,Finance & Auditor,25.06.2024,listephen@cannon-romero.com & 2816514495x1990,"Excel, Audit, Java, Python","Regression_1, HR_Reform-2020",$64157,Left in 2023#
+193,Keith Chen DVM,Support & Helpdesk,12/09/2020,kellymichelle@mitchell.com ; 5024013367x776,"Audit, Java, Selenium, CRM",FY2021,$60473,"Needs training, poor CRM adoption"
+194,Christopher Higgins,IT & Developer,24/12/2021,daniellehayes@beltran.org ; 0112881568,"Audit, Java, Communication, Python","B205, Internal_R&D, T001",$80886,"Needs training, poor CRM adoption"
+195,Amy White,Sales & Manager,2021/07/18,paulaparker@wood-mitchell.biz / 0013224968327x44679,"Communication, Python, Excel, CRM",WestRegion,$48408,Active
+196,Julie Houston,HR - Manager,2021/05/28,alexdavis@yahoo.com & (758)0329389,Testing,"B205, T001, Internal_R&D",$45026,
+197,Rodney Martin,Finance-Auditor,2022/08/28,sharonramsey@yahoo.com / 2313007581,"Excel, Selenium",T001,$55256,Active
+198,Paul Jackson,Sales - Executive,2023/04/26,jennifer38@gmail.com & 240.202.9783x366,"Excel, Tally, CRM","A101, FY2021",$82600,Left in 2023#
+199,Deborah Young,Finance-Accountant,03.10.2022,joansloan@greene.org ; 2204009804x0326,Negotiation,"B205, A101",$73411,Left in 2023#
+200,Kenneth Sims,Sales-Executive,09-04-2023,xsmith@reid-schmidt.biz ; 1248349796x786,"Negotiation, Excel",FY2021,$46763,
+201,Elizabeth Webb,Support-Tech Support,23.11.2024,sean12@summers.net ; 582.941.1806x2118,"Excel, CRM, Audit, Python",WestRegion,$56238,
+202,Aaron Robinson,Sales - Executive,09-Feb-21,juliehardy@may-smith.com / 056.103.1316x19789,"Communication, Selenium, Negotiation","Internal_R&D, FY2021",$80933,
+203,Mark Medina,IT & Tester,16.04.2025,uwalton@hernandez.com / 5797818334,"CRM, Communication","T001, B205, A101",$61274,Transferred to DevOps dept.
+204,Roberta Johnson,Sales - Manager,14/07/2022,hicksann@hotmail.com & (433)6816225x54899,"Testing, Communication","T001, HR_Reform-2020",$78625,"Needs training, poor CRM adoption"
+205,Ashley Marks,HR - Manager,29/04/2022,fmckenzie@lopez.com ; +14551782527,Audit,"Internal_R&D, Regression_1",$69560,Transferred to DevOps dept.
+206,Matthew Ewing,HR & Manager,07-07-2023,lorinovak@gmail.com ; +12184856804x69420,"Testing, Excel, Negotiation, Tally","Regression_1, QA_V1, B205",$75118,Transferred to DevOps dept.
+207,Jaime Herrera,Sales - Manager,2022/06/24,lukemyers@gmail.com & 0014518068036x8725,"CRM, Testing, Audit","Regression_1, Internal_R&D, QA_V1",$70771,Transferred to DevOps dept.
+208,Glenda Heath,Finance & Auditor,2024/07/21,timothy03@reynolds.com & 0013217706676,"Selenium, Negotiation",A101,$42324,Active
+209,Joseph Lutz,Sales - Manager,2025/06/16,bjackson@yahoo.com / (494)1562943,"Audit, Selenium, Negotiation, Testing","WestRegion, Internal_R&D",$69437,Transferred to DevOps dept.
+210,Micheal Boyle,HR-Recruiter,23-11-2023,kimberly35@gmail.com & 1592725512,"Selenium, Communication, Java","A101, FY2021",$75302,Active
+211,Michael Rodriguez,Support & Tech Support,03.08.2020,alexisjohnson@gmail.com & 9557207286x667,"Testing, Selenium, Communication, Audit","WestRegion, A101",$80478,"Needs training, poor CRM adoption"
+212,Bill Oliver,HR-Manager,2023/03/29,jameswatson@castillo.org ; 653.264.6897x9784,"Testing, Audit","A101, B205",$66342,"Needs training, poor CRM adoption"
+213,Jason Lopez,Sales - Executive,30-Jul-24,davidsonernest@stanley.biz ; 112.230.9462x784,Negotiation,"FY2021, WestRegion, QA_V1",$58041,Transferred to DevOps dept.
+214,Kelly Wood,HR - Manager,30.07.2021,williamscarl@gmail.com & 4790549744,"CRM, Python",Regression_1,$60372,
+215,Brittany Good,Finance & Auditor,15.11.2024,elizabeth90@cox.com ; 950.363.8449,"Python, Java","B205, WestRegion, Internal_R&D",$79642,Transferred to DevOps dept.
+216,Matthew Wade,HR - Manager,14-04-2024,ashleyreid@huff-gonzalez.info ; 0017576841898x37663,"Communication, Testing, Selenium, Negotiation","HR_Reform-2020, FY2021, Internal_R&D",$82585,Promoted last year
+217,Alexander Morgan,Finance-Auditor,2023/06/28,rmcdonald@daniel.com ; 0010113927796x3241,Java,Internal_R&D,$75340,"Needs training, poor CRM adoption"
+218,Chad Thompson MD,HR - Manager,24/10/2024,kevin70@gmail.com ; 2479337730x22511,"Selenium, Excel","Internal_R&D, T001, FY2021",$59752,Left in 2023#
+219,David Gonzalez,IT-Developer,2021/03/22,kelleyfrancisco@anderson.info ; (642)0258399x389,"CRM, Communication, Testing, Java",A101,$68548,"Needs training, poor CRM adoption"
+220,Angelica Wong,Finance-Accountant,17-Jun-21,seangray@yahoo.com ; 951.899.0656,"Negotiation, Tally, Selenium, Testing","Internal_R&D, B205",$49894,"Needs training, poor CRM adoption"
+221,Jennifer Price,Sales-Manager,10-May-23,daviddavis@yahoo.com / 0010929257284x685,CRM,"Regression_1, QA_V1, HR_Reform-2020",$81773,Active
+222,Brenda Carey,HR-Recruiter,11-Dec-23,ochristensen@hampton.com / 0666979639x9182,"Tally, Negotiation, Communication","QA_V1, B205, A101",$43274,Active
+223,Jaime Schultz,Finance - Accountant,2020/10/30,chadbrewer@gmail.com ; 270.155.3130x8787,"Tally, Python, Audit",HR_Reform-2020,$65933,"Needs training, poor CRM adoption"
+224,David Brown,Sales & Executive,21-Nov-21,holmesangela@gmail.com & (587)0757327,"Communication, Excel, Audit, Java","T001, HR_Reform-2020",$58899,
+225,Christopher Moreno,HR-Manager,02.07.2024,kyleandrews@nelson.com / (184)1396683,"Java, Testing",B205,$61459,Transferred to DevOps dept.
+226,Philip Turner,Sales - Manager,27-Apr-22,gatestara@hotmail.com ; 092.179.5048x777,"Tally, Negotiation, CRM, Communication","WestRegion, B205, Internal_R&D",$53826,Active
+227,Raymond Higgins,Finance - Auditor,03/03/2024,pmeyer@hotmail.com & (446)1162228x197,Negotiation,FY2021,$49071,Active
+228,John Thompson,Support & Helpdesk,2022/05/06,jasonnguyen@moreno.org ; 0332274143,"Audit, Negotiation, Communication","Regression_1, B205",$62046,Promoted last year
+229,Jessica Wall,Finance-Auditor,18.05.2023,hendrixhayley@cooper.biz / 3751483570,Selenium,"B205, FY2021, Internal_R&D",$49249,Promoted last year
+230,Michael Beasley,IT & DevOps,10.11.2022,taylorcook@dixon.com & 0019313531394,"Negotiation, Python, Testing, CRM","A101, FY2021",$65091,Transferred to DevOps dept.
+231,Christopher Taylor,Sales-Manager,05.09.2023,bradleydana@baldwin-davis.com ; 0904934670,Python,"HR_Reform-2020, FY2021, QA_V1",$48914,Active
+232,Danny Walker,HR-Manager,2020/09/13,kyle47@gmail.com / 0017531132018,"Audit, Tally, CRM","Internal_R&D, B205, A101",$76747,Promoted last year
+233,Glenn Richmond,HR & Recruiter,19-06-2025,kimberlyflores@jones-weeks.com & 7491662312,"Tally, Selenium",WestRegion,$55466,Transferred to DevOps dept.
+234,Randall Lee,Finance & Accountant,2020/10/12,anthonysutton@gmail.com / (444)4041162,"Testing, Tally, Selenium","B205, WestRegion",$64507,
+235,Jennifer Simpson,Sales-Manager,2023/09/07,pwilson@kelly.net & 5782266924x2839,"Negotiation, Excel, Audit, Tally","Internal_R&D, B205, WestRegion",$62579,
+236,Matthew Russell,Sales - Executive,30/05/2023,molinamarcus@gmail.com / 3630922606,"Selenium, Communication, Audit, Excel","HR_Reform-2020, Internal_R&D, T001",$52056,Active
+237,Veronica Hayes,IT - Developer,2023/05/16,kaylamckay@stein.com / 9477003896,"Python, Audit, Excel","A101, T001",$43913,Left in 2023#
+238,Eric Acosta,HR & Recruiter,12-Apr-22,frankpetty@yahoo.com ; (569)7861087,"CRM, Testing",HR_Reform-2020,$79995,"Needs training, poor CRM adoption"
+239,David Davis,HR - Recruiter,08-Aug-23,kathy69@dalton.biz / 0796205289,"Selenium, Communication","FY2021, Regression_1, A101",$73560,"Needs training, poor CRM adoption"
+240,Lori Case,IT - DevOps,08-Mar-21,fmoreno@gmail.com ; 9765323930,"Tally, Testing","QA_V1, Internal_R&D",$41386,Promoted last year
+241,Frank Coleman,IT & Developer,13-Dec-22,harrismelissa@koch.com ; +10038717475x25063,"CRM, Selenium, Tally",A101,$86031,Left in 2023#
+242,Rodney Henry DVM,HR-Manager,10.12.2022,berryjonathon@morales.com / 0018435488352x76704,Audit,"Internal_R&D, B205",$86168,Active
+243,David Hill,Support - Tech Support,26-10-2024,dukechristine@gmail.com ; 3703733235,"Excel, Selenium, Communication","Internal_R&D, FY2021",$66990,Transferred to DevOps dept.
+244,Steven White,IT - Tester,11-11-2022,halldana@gmail.com ; 0982540277,CRM,T001,$46590,Left in 2023#
+245,Stacy Thompson,Finance & Auditor,2022/11/22,ramosadam@cohen.biz ; 715.294.1896,"Selenium, Python, Testing, Negotiation","Regression_1, FY2021, T001",$65390,Left in 2023#
+246,Frank Scott MD,IT - Tester,23.06.2021,pamelahunt@gmail.com & 833.771.2014,"Excel, Testing, Selenium","HR_Reform-2020, Regression_1",$56752,Left in 2023#
+247,Melissa Wang,Finance & Accountant,30-Oct-21,carla50@hotmail.com ; +13474302185,"Excel, Audit, Java",Regression_1,$74558,
+248,Lauren Whitaker,Finance & Accountant,25/11/2022,peterking@hotmail.com / (269)2608213x03063,"Selenium, Excel","Internal_R&D, T001",$59045,"Needs training, poor CRM adoption"
+249,Tammy Navarro,Support-Helpdesk,12-12-2022,jbradshaw@gmail.com & 0303103834x302,"Java, Python","T001, HR_Reform-2020, Regression_1",$65852,"Needs training, poor CRM adoption"
+250,Stanley Stone,HR - Manager,21/06/2023,imorris@mason.org / (404)6706616x01343,Testing,"QA_V1, FY2021",$81315,Promoted last year
+251,Kyle Kennedy,Support-Tech Support,11-04-2022,aaron77@hotmail.com ; 0012121863256x09832,"Excel, Testing, Communication",HR_Reform-2020,$87449,Promoted last year
+252,Dominique Rice,Finance & Accountant,09-05-2022,uatkins@gmail.com & 0015881564908x465,Selenium,"FY2021, T001",$85173,Transferred to DevOps dept.
+253,Richard Ferguson,IT & DevOps,2021/07/31,ipeters@nielsen-kane.com / +14640828955x849,"Tally, CRM, Testing",T001,$71436,Promoted last year
+254,Robert Simpson,Support - Helpdesk,09.02.2025,harveykristi@gmail.com & 0018716356861,"Selenium, Communication, Python, Audit","WestRegion, HR_Reform-2020, QA_V1",$45592,Promoted last year
+255,Adam Estrada,IT-DevOps,10/09/2024,heather64@wilson-ware.com / 0013783168960,"Java, Communication, Audit","Internal_R&D, B205, FY2021",$44843,Transferred to DevOps dept.
+256,Marie Bartlett,Sales & Executive,2022/11/06,sarahgreen@gonzalez.net & 3652273160x38453,"Selenium, Excel",A101,$61448,Active
+257,Mr# Joe Brady,HR - Manager,14.09.2022,westrobert@nelson.com & 1142365343,"Java, Tally, Negotiation, Excel","HR_Reform-2020, QA_V1, FY2021",$44286,"Needs training, poor CRM adoption"
+258,Donna Cobb,HR & Manager,25/03/2023,meltonkaren@hoffman.com & +11988532573x8666,"Tally, Python, Audit","FY2021, Internal_R&D",$82612,Left in 2023#
+259,Ashley Henderson,Sales & Executive,10-Jun-23,timothyjacobs@snyder.com / (627)1108033x6226,"Python, Selenium, Audit","FY2021, QA_V1",$68224,Promoted last year
+260,William Banks,Finance & Accountant,2022/02/07,zoe39@moore-parker.com ; 0015953221904x823,"Selenium, Testing, CRM",A101,$71589,Promoted last year
+261,John Sanders,Sales - Manager,17-02-2025,ydavila@brown-murphy.com & (349)0186444x744,"Negotiation, Testing, Java, CRM",WestRegion,$65959,Active
+262,Arthur Gilbert,HR-Manager,2022/01/31,james98@yahoo.com / 8272018908,Negotiation,"WestRegion, Internal_R&D, QA_V1",$77715,Active
+263,Michelle Jones,Finance & Accountant,2022/04/06,kylekeith@yahoo.com / 576.422.8813x78262,Python,HR_Reform-2020,$76924,Transferred to DevOps dept.
+264,Mario Thompson,Sales - Manager,20.01.2023,uwise@yahoo.com / 6513331559,Selenium,HR_Reform-2020,$80784,Active
+265,Joshua Allen,IT-DevOps,21/04/2025,michael99@gray-moore.com & (068)4334642x488,Selenium,"FY2021, A101, T001",$63429,Transferred to DevOps dept.
+266,Olivia Stokes,Sales-Executive,01-Feb-23,todd56@yahoo.com & 8526260062x3406,"Testing, Python",HR_Reform-2020,$89382,Promoted last year
+267,Joseph Carlson,HR-Manager,19-12-2020,amber48@solis-bradley.com / (968)6948917x886,"Communication, Audit","B205, WestRegion",$81393,Active
+268,Martha Yu,Support - Helpdesk,15.09.2024,vmurphy@yahoo.com / 4638892425,"Tally, Excel, Python","Internal_R&D, B205",$89544,Active
+269,Monica Lane,Sales-Manager,18-07-2023,rebeccasmith@faulkner-rubio.com & 5187777980x907,"Java, Testing","A101, WestRegion, QA_V1",$56156,"Needs training, poor CRM adoption"
+270,Dillon Paul,Finance - Auditor,22-08-2021,newtontimothy@hotmail.com & 0014644564204x9539,Negotiation,QA_V1,$62617,Active
+271,Eric Hebert,Support-Helpdesk,26.06.2024,vpope@hotmail.com & 0013019061141x15750,Testing,HR_Reform-2020,$89672,"Needs training, poor CRM adoption"
+272,Anthony Chambers,HR-Recruiter,05.01.2025,sarasmith@hotmail.com ; 0010840335893x36046,"Audit, Python, Testing, CRM","T001, Internal_R&D",$52259,
+273,Kathleen Davis,Support & Tech Support,22-01-2021,gainesjeff@gmail.com ; 0019926066916,"CRM, Java, Selenium, Excel",T001,$57154,Promoted last year
+274,Rose Lawrence,Finance-Accountant,30-11-2023,umartinez@yang.info & 0014443184148x3022,"CRM, Audit, Java","FY2021, Regression_1, A101",$67074,Active
+275,Mark Williams,Finance-Auditor,19.06.2022,gbradford@anderson.com & 6982993462,"Java, Python, Audit","B205, Internal_R&D",$69395,Left in 2023#
+276,Russell Johnson,Support - Helpdesk,19.04.2022,amycampbell@hotmail.com & 308.436.1905,Tally,WestRegion,$66817,Transferred to DevOps dept.
+277,David Bowers,Finance - Accountant,28-Sep-24,cbrown@gmail.com / 5361864986,"CRM, Testing","Internal_R&D, HR_Reform-2020",$56638,Active
+278,David Richards,HR-Recruiter,13-09-2024,matthew91@bender.biz & 7022974962,"Tally, CRM, Python, Excel","HR_Reform-2020, Internal_R&D",$40893,Left in 2023#
+279,Kristen Gutierrez,IT - Tester,05/07/2023,ryan05@dillon-clark.com ; (464)1123808x57805,"Python, Communication, Java","B205, QA_V1",$65723,Active
+280,Rachel Lewis,IT & DevOps,26.11.2020,heatherharris@mcconnell.net & 0013584557639x909,"Excel, Java, Negotiation","FY2021, B205",$76162,Active
+281,Manuel Caldwell,Finance & Accountant,05/10/2023,samantha28@clark.org & 752.601.6215x5149,Tally,"Internal_R&D, WestRegion, Regression_1",$84282,
+282,Matthew Powell,Finance-Auditor,13-Jan-21,ywilliams@roberts-moore.com / 841.974.8353x10619,"Selenium, Communication","WestRegion, T001",$50959,Left in 2023#
+283,Patrick Smith,IT - Developer,13.06.2025,david08@richardson-jimenez.com / 681.493.9352x328,"Tally, Testing","QA_V1, Internal_R&D",$70917,Active
+284,Nicole Rodgers,IT & Developer,23/11/2022,mejiaangela@gmail.com / (546)8731525,"Python, Tally","T001, B205",$82054,Active
+285,Albert Jones,IT & Developer,19.01.2022,ethan48@olson.com / 174.304.0216x887,"Python, Java, CRM","FY2021, Regression_1, A101",$48496,Promoted last year
+286,Traci Gay,Finance - Auditor,12/02/2022,joshua40@hotmail.com / 0011239169298x86162,"Negotiation, Excel, Tally",A101,$82976,Active
+287,Richard Rice,IT & Developer,06/06/2024,hesswayne@parks-green.net & 765.264.1388x591,Excel,"Regression_1, WestRegion, B205",$55901,"Needs training, poor CRM adoption"
+288,Amber Bowen,HR - Recruiter,2023/10/03,davidhuynh@hotmail.com / 0014925809448,"Excel, Audit",QA_V1,$69400,"Needs training, poor CRM adoption"
+289,Cody Baldwin,IT-DevOps,25.01.2023,danabaldwin@yahoo.com / (306)2065662x25891,"Java, Excel","QA_V1, A101",$60836,Transferred to DevOps dept.
+290,Melissa Sparks,Support - Helpdesk,2024/01/18,carternicholas@klein.com & +10922798537,Java,"Internal_R&D, WestRegion, T001",$66696,
+291,Samuel Murphy,HR & Manager,21-08-2020,charles98@yahoo.com & 0019061813170x944,"Tally, Testing, Communication",A101,$55989,"Needs training, poor CRM adoption"
+292,Michael Pierce,Finance - Accountant,29-03-2024,ramseymonique@lee.com ; 880.292.3404x53782,Selenium,"QA_V1, B205",$45410,Transferred to DevOps dept.
+293,Kevin Davis,IT - DevOps,14-05-2023,lauren21@morrison-underwood.com ; 7750739799,Tally,"FY2021, T001, Internal_R&D",$88071,Left in 2023#
+294,Terri Fischer,HR & Manager,27/04/2021,michellerangel@yahoo.com / 133.519.7112,"Negotiation, Audit","FY2021, Internal_R&D",$73339,Transferred to DevOps dept.
+295,Erica Gonzalez,Finance - Auditor,15/12/2024,osanchez@hotmail.com & 756.807.0178,"CRM, Java, Python",Regression_1,$73398,
+296,Michael Campbell,HR - Manager,18/11/2023,estevens@middleton.info / 5831041712x58968,Communication,B205,$65392,Active
+297,Kenneth Marshall,Sales-Manager,18-04-2023,davisdevin@gmail.com ; (782)6935047x969,"Audit, Communication, Excel","WestRegion, B205, T001",$52001,"Needs training, poor CRM adoption"
+298,Raymond Thompson,Finance - Auditor,31/05/2022,rossnathaniel@miller.com ; 001.301.1112x21050,"Excel, Communication, Negotiation",FY2021,$56224,Left in 2023#
+299,Jeff Baker,Finance & Auditor,16.10.2024,lyonskyle@rogers.net ; +14656951719x555,"Testing, Selenium, Negotiation, Java","QA_V1, T001, HR_Reform-2020",$64073,Active
+300,James Watkins,IT & DevOps,05-05-2024,johnclark@miller.org & 5376821917,"Excel, Audit, Java, Python","A101, HR_Reform-2020",$43311,Left in 2023#
+301,Amanda Wilkinson,Finance - Auditor,17/10/2021,brandy55@cruz.com / 6234497267x706,"Python, Communication, Selenium, Tally","A101, T001, QA_V1",$47805,Active
+302,Alexandra Cohen,Sales-Executive,28.04.2022,onealsandra@johnson.info / 636.631.3522x7186,"Python, Java",FY2021,$45068,Active
+303,Sarah Anderson,Sales & Manager,2020/10/16,browndavid@cannon.com ; (283)9485404x787,"Python, Audit, CRM, Java","A101, B205",$49686,Transferred to DevOps dept.
+304,Zachary Hernandez,IT - Tester,2023/08/19,lori39@yahoo.com ; 3519531058,"Communication, Excel, Audit",Regression_1,$78272,"Needs training, poor CRM adoption"
+305,Jason Miller,IT & Developer,29.04.2021,qwilliams@dennis.com & (186)7048033,"Audit, Selenium, Testing, CRM","HR_Reform-2020, QA_V1, Internal_R&D",$48002,
+306,Todd Hardy,Finance & Auditor,24-Mar-23,kellysmith@pope.com & +18271958594x49197,"Python, Testing, Communication, Negotiation","A101, T001",$53431,Active
+307,Adrian Hall,IT-DevOps,27-Mar-21,judy40@boyd.com / 8632201912x10127,Audit,"FY2021, A101, WestRegion",$66103,Transferred to DevOps dept.
+308,James Weaver,Finance-Accountant,2024/01/10,natalieroberts@hotmail.com / (078)3176714x82955,"Tally, Audit","Regression_1, B205",$80295,Transferred to DevOps dept.
+309,Lance Ross,HR-Recruiter,06-May-23,john67@hotmail.com ; 5615748130x860,"Selenium, Communication",FY2021,$78067,
+310,Sara Munoz,Finance - Auditor,08.12.2024,jadams@yahoo.com & +18334246133x4661,"Java, Testing, Python, Excel","B205, FY2021",$40511,Left in 2023#
+311,Lisa Lee,Finance & Accountant,26.08.2022,fwilson@hotmail.com ; (222)4773571x54802,"Java, Negotiation, Testing","Regression_1, HR_Reform-2020, Internal_R&D",$58625,"Needs training, poor CRM adoption"
+312,Michael Hardy,IT - DevOps,2021/02/17,shorn@smith.com ; (307)5854061x5811,"Negotiation, Java",A101,$89136,Transferred to DevOps dept.
+313,Gary Harris,Support & Tech Support,26-Sep-23,joseanderson@willis.com / 228.809.3041x1260,Excel,Regression_1,$44483,Transferred to DevOps dept.
+314,Margaret Foley,IT - DevOps,13/02/2023,brooksjennifer@rodriguez-maddox.com ; 9821449674x021,"Python, Java, Selenium",HR_Reform-2020,$76350,"Needs training, poor CRM adoption"
+315,Alfred Barker,Support - Helpdesk,22-10-2020,adamsjoel@moody.net & 6914725286,"Java, Selenium","B205, WestRegion, T001",$56773,
+316,Mark Rodriguez,HR & Recruiter,2021/03/31,nicole88@gmail.com ; 2481563752,"Excel, Testing","T001, Regression_1",$46337,
+317,Jessica Acosta,Sales - Manager,06-09-2023,brownmaria@hotmail.com / 4872158360x0063,Communication,"FY2021, WestRegion",$78043,Promoted last year
+318,Jason Rowe,Finance - Accountant,19-07-2020,qwilliams@floyd.biz & 830.029.3033x67976,"Python, Excel, Communication",A101,$89361,Active
+319,Lynn Nelson,Support - Tech Support,15-05-2022,dixonkrystal@stevenson-patel.com ; 645.736.3822x259,"Negotiation, Testing","Internal_R&D, B205, A101",$59500,Left in 2023#
+320,Joshua Huerta,IT - Tester,18/06/2024,dannyzimmerman@gmail.com ; (626)0783785,Communication,"WestRegion, Internal_R&D",$41149,Left in 2023#
+321,Traci Nguyen,Support-Tech Support,23.08.2022,thomas77@yahoo.com / +11272832593x642,Java,"T001, FY2021",$80820,Promoted last year
+322,Adam Adkins,IT-DevOps,24.08.2020,rmcmahon@scott.com & 403.744.1006x2967,Selenium,B205,$62839,Left in 2023#
+323,Dr# Carl Rhodes,Finance - Accountant,28-09-2020,tlin@green-hall.com / 0012637612799x206,"Communication, Audit, Excel, Tally","B205, WestRegion, QA_V1",$55979,Transferred to DevOps dept.
+324,Bethany Hill,Sales & Manager,20-03-2024,rogerscynthia@gmail.com ; 0018372711214x6856,"Python, Tally, Negotiation",T001,$69061,
+325,Cody Foley,IT-Developer,27-Jan-23,igray@yahoo.com ; 2868705898,"Java, Testing",B205,$50729,Promoted last year
+326,Anthony Torres,IT - Tester,28.06.2022,sarahrodriguez@flores.net & 7942833838x65872,Audit,"HR_Reform-2020, T001, A101",$88985,"Needs training, poor CRM adoption"
+327,Christopher Stout,Finance-Auditor,22/07/2022,hallterri@williams-ramirez.com ; 559.541.6171,Excel,FY2021,$65636,Promoted last year
+328,Philip Frazier,HR-Manager,08-12-2021,fullersteven@long.biz & 276.996.6883x7142,"Communication, Testing, CRM, Java","A101, B205",$64616,Active
+329,Nancy Sheppard,IT & Tester,04-10-2021,bryanmccall@hotmail.com / (899)5499193x2825,"CRM, Negotiation","Internal_R&D, QA_V1",$47725,"Needs training, poor CRM adoption"
+330,Debra Lyons,Finance - Accountant,12.12.2022,ramosamber@gmail.com & (577)9989993x7885,"Communication, Java, Excel, Negotiation","WestRegion, Internal_R&D, QA_V1",$59201,Active
+331,Allison Coleman,Finance & Accountant,03.04.2021,wromero@yahoo.com & 969.965.0285,"Audit, Java","T001, QA_V1, WestRegion",$43089,"Needs training, poor CRM adoption"
+332,Emma Moss,Sales - Executive,07/04/2022,mariamartin@gmail.com / (286)2714900x2812,"Testing, Python","WestRegion, Internal_R&D, FY2021",$53229,Left in 2023#
+333,Megan Jimenez,Support & Tech Support,09-02-2024,jeffreyluna@smith.biz / +10197782785,"Java, Negotiation, Python","QA_V1, A101, WestRegion",$81512,Left in 2023#
+334,Ashley Miller,IT-DevOps,2023/09/11,mayryan@mcmahon.com & 7837816653,Audit,T001,$47044,"Needs training, poor CRM adoption"
+335,Michelle Nichols,IT - DevOps,2023/05/15,sandovaljacob@allison.biz & 760.509.5366x74128,"Testing, CRM, Negotiation, Selenium","Regression_1, Internal_R&D",$62520,Promoted last year
+336,Nancy Hopkins,HR - Recruiter,01.02.2021,jeremiah31@salazar.biz ; 3913463198,Selenium,B205,$52103,Transferred to DevOps dept.
+337,Jeffrey Russo,HR - Recruiter,2020/09/07,audreyrios@kelley.com & 6831612114,"CRM, Communication, Java, Excel","T001, B205, HR_Reform-2020",$65130,"Needs training, poor CRM adoption"
+338,Paula Cox,HR - Manager,18-03-2022,nichole81@sawyer.net / 070.263.3428x40112,"Excel, CRM, Communication","FY2021, T001",$60877,Transferred to DevOps dept.
+339,Cory Rojas,Support - Helpdesk,23-Apr-24,sjames@lindsey.com / (810)9399457x3588,"Audit, Tally","T001, QA_V1, WestRegion",$66078,Active
+340,Joshua Torres,Support-Helpdesk,21.03.2022,millerashley@tanner-glover.net ; 629.678.0161,"Testing, Audit, Excel","T001, Internal_R&D",$72883,Promoted last year
+341,Katherine Reyes,Sales - Manager,07.10.2021,joshua25@clark-mann.com ; 9293445831,"Excel, CRM","T001, HR_Reform-2020",$44373,"Needs training, poor CRM adoption"
+342,Amanda White,Support - Helpdesk,07-02-2021,john96@massey-perez.com & +10471384088,"Testing, Negotiation, Python",T001,$65220,Transferred to DevOps dept.
+343,Michael Lynch,Support & Helpdesk,21-06-2025,langholly@gmail.com / 8750358801,"CRM, Audit, Communication, Java","FY2021, B205, WestRegion",$48463,Left in 2023#
+344,Kurt Petersen,IT-DevOps,20.04.2024,hannahbradley@yahoo.com & 0016756914575x0319,"Communication, Selenium",Regression_1,$64324,Active
+345,Nathan Hill,Support - Helpdesk,12-Nov-24,ymyers@cole-harrison.com / 0014998424068x1448,"Negotiation, Communication, Selenium","B205, Internal_R&D, WestRegion",$43958,"Needs training, poor CRM adoption"
+346,David Hebert,HR - Manager,16/09/2023,ramirezkevin@gmail.com & 0015621983365,"Tally, CRM, Negotiation","QA_V1, HR_Reform-2020, FY2021",$75263,
+347,Michael Barnes,Sales-Manager,20.04.2025,hudsonjohnny@yahoo.com / 0018715450988x5698,"Negotiation, Tally","B205, FY2021, HR_Reform-2020",$65377,Promoted last year
+348,Amy Hernandez,HR & Manager,11.03.2022,moralesbrittany@simmons.org / 994.771.9819,"Excel, Python, Audit, Tally","FY2021, QA_V1, T001",$62384,
+349,Rachel Sherman,Support-Helpdesk,16.09.2020,zgraves@hickman.com / 0019098358882,"Excel, Python, Testing","Internal_R&D, QA_V1",$68274,Active
+350,Paula Horne,IT-Developer,29-09-2023,melissabarker@gmail.com ; 2368721013x5051,"Excel, Selenium, Python",T001,$45322,Active
+351,Brenda Summers,IT-Tester,09-Jan-22,adam39@yahoo.com / (516)0224937x1995,"Tally, Communication, Negotiation","HR_Reform-2020, Internal_R&D",$54733,Transferred to DevOps dept.
+352,Sonya Turner,HR-Recruiter,19-09-2022,brownkara@moore.net ; 9588913729x59946,"Audit, Communication, Python, Negotiation","HR_Reform-2020, B205",$69885,Left in 2023#
+353,Ashley Gomez,Support-Helpdesk,29.04.2021,erika34@gmail.com & 5999620050x1456,"Selenium, Python","Internal_R&D, A101, Regression_1",$89520,Promoted last year
+354,Courtney Hurst,Finance-Accountant,07.05.2021,gilbertboyd@gmail.com & (640)3675239,"Excel, Communication","T001, QA_V1, B205",$78577,
+355,William Smith,IT-DevOps,05-03-2023,washingtonjodi@wheeler-fox.com / 3135350502x9950,Excel,"Regression_1, WestRegion",$69120,Active
+356,Kelly Barber,Sales & Manager,12-01-2023,millerdaniel@yahoo.com ; 3237775463,Negotiation,"B205, HR_Reform-2020",$52285,"Needs training, poor CRM adoption"
+357,Amanda Herman,IT & Tester,12-01-2021,alan13@snow-russell.com / (588)9113688,Audit,"A101, HR_Reform-2020, QA_V1",$57632,Promoted last year
+358,Walter Bell DVM,IT-Tester,17-05-2023,anthony06@hotmail.com / 626.656.4461x26116,"Tally, CRM, Excel",T001,$88494,Left in 2023#
+359,Derek Thompson,Finance-Auditor,21.08.2022,hamptonheather@jensen.info & 0013972084268x82732,"Testing, Audit",FY2021,$62456,Promoted last year
+360,Mrs# Lori Stanton DDS,Sales - Manager,2020/07/27,hklein@hotmail.com / 277.894.1732,"Java, Communication, Python, Audit","Internal_R&D, HR_Reform-2020, FY2021",$85869,Active
+361,Anthony Banks,Finance - Accountant,25.06.2021,jacklewis@miller.com ; 500.054.9191x8120,"Negotiation, Excel, Java","HR_Reform-2020, WestRegion, A101",$65825,Promoted last year
+362,Emma Smith,IT - DevOps,12.09.2024,gonzalezsusan@yahoo.com & +12066122908x523,"CRM, Communication, Testing","A101, Internal_R&D",$45819,Active
+363,Michael Pugh,Support & Tech Support,16/03/2025,velasquezcrystal@washington.com & 5861124550,Audit,"FY2021, WestRegion, Regression_1",$75905,Promoted last year
+364,Vanessa King,Support-Tech Support,12-03-2021,stephanielee@hughes.com ; 7020878558,Communication,Internal_R&D,$89418,
+365,Kristina Henderson,Support-Tech Support,21-03-2022,wmorris@powers.com / 606.403.7390x815,Tally,"HR_Reform-2020, FY2021, Internal_R&D",$41508,Active
+366,Kelly Fuller,Finance & Accountant,28-Apr-21,fstevens@robinson-murray.biz ; 2615848225,CRM,"Regression_1, B205",$53912,Left in 2023#
+367,Lori Benson,Finance - Auditor,19-Jul-23,marynewman@gmail.com & 0228567363x377,"Java, Python","HR_Reform-2020, A101",$61397,Left in 2023#
+368,Kimberly Alexander,Support-Helpdesk,2024/09/25,molinalori@hotmail.com / 0015074133461,"Excel, Testing, Python, Java",FY2021,$61485,
+369,Casey Montgomery III,Sales-Executive,11-07-2024,cory44@hotmail.com ; 3447319516x4984,"Excel, Communication, CRM","HR_Reform-2020, QA_V1",$81658,Transferred to DevOps dept.
+370,Emily Harris,Finance - Accountant,28-Mar-24,annette77@hotmail.com & 133.855.1469,Negotiation,"QA_V1, WestRegion",$57258,
+371,Tracy Kramer,Finance-Accountant,13-05-2023,christinacox@hotmail.com / 5366217704,"Communication, Negotiation, CRM","B205, Regression_1, WestRegion",$71796,Transferred to DevOps dept.
+372,Tyler Fisher,IT-Tester,16-Dec-20,villarrealpeter@wells.com & 0016423982096x32505,"Python, Tally, Excel, Audit",Internal_R&D,$81240,"Needs training, poor CRM adoption"
+373,Timothy Martin,HR-Recruiter,28-04-2024,roberthayes@bautista-keller.info & (723)2047633x426,"Audit, Excel","Internal_R&D, WestRegion",$56754,Promoted last year
+374,Victoria Miles,HR-Recruiter,28.06.2022,martin57@gmail.com & +10748104552,"Testing, Tally","FY2021, QA_V1",$78659,
+375,Maria Hart,Finance & Auditor,2023/02/25,holdenbrittany@warner.com / 0013081024166x727,"Python, Testing",WestRegion,$72327,"Needs training, poor CRM adoption"
+376,Michael Gonzalez,IT - DevOps,12-Sep-23,eayala@hotmail.com & 0194720940,"Negotiation, Java","A101, QA_V1, T001",$41786,Transferred to DevOps dept.
+377,Tiffany Lopez,Support - Tech Support,13-Jan-23,ashley86@fisher.info & 176.373.8336x13901,"Communication, Testing, Excel, Audit",Regression_1,$76071,Transferred to DevOps dept.
+378,Manuel Palmer,Finance - Accountant,2022/10/08,rtran@hotmail.com ; +18554379478x2293,"Selenium, CRM, Testing","QA_V1, T001, A101",$43066,Left in 2023#
+379,Sarah Moore,Finance-Auditor,18.06.2023,parkerjeffrey@hotmail.com ; +19128579622x80165,"Python, Negotiation, Testing, CRM","QA_V1, HR_Reform-2020, T001",$57276,Transferred to DevOps dept.
+380,Renee Baker,Sales-Manager,03-May-24,erica47@yahoo.com ; 0010953351250x62304,"Python, Selenium","QA_V1, HR_Reform-2020, Regression_1",$72130,Promoted last year
+381,Connie Patterson,IT-Developer,01-Mar-21,tmoore@hotmail.com ; 447.015.3435,Negotiation,"FY2021, QA_V1",$46780,
+382,Nicole Pugh,Sales-Executive,07/01/2024,melissacortez@gmail.com & (536)9590206,Negotiation,"HR_Reform-2020, A101, Internal_R&D",$68975,
+383,Juan Cook,Finance & Auditor,07-Jan-21,gnichols@hotmail.com ; 501.303.3715,"Excel, Audit, Java","WestRegion, Internal_R&D",$69172,
+384,Eric Johnson,IT - Developer,13-Jan-21,katelynjohnson@gmail.com & 463.751.6828x9584,"Audit, Excel, Tally","B205, HR_Reform-2020, QA_V1",$60935,Active
+385,Ronald Kennedy,HR - Recruiter,07-09-2021,scott22@russell.com & 0017864862509,"Testing, Negotiation, Java, CRM",FY2021,$58473,Transferred to DevOps dept.
+386,Dillon Beasley,HR & Manager,27.06.2021,fwhite@yahoo.com / +12439316490x14544,"Python, Selenium","FY2021, WestRegion, HR_Reform-2020",$87504,Left in 2023#
+387,Christopher Steele,Support - Helpdesk,28.05.2021,birdsandra@gmail.com & +19464529012x324,"Java, CRM, Tally","B205, T001, Internal_R&D",$69530,Left in 2023#
+388,Logan Mason,IT-Tester,2022/09/26,owilliams@smith-espinoza.org & +17454343544x7926,"Tally, Python, Selenium, Excel","T001, QA_V1",$74942,Left in 2023#
+389,Bobby Harvey,Support & Helpdesk,31/10/2021,rebekah24@hotmail.com ; 0019806956966x1315,"CRM, Audit, Selenium","HR_Reform-2020, A101",$42807,Promoted last year
+390,Ronald Smith,IT & Developer,14/11/2021,kimharrison@mcbride-henderson.info ; 0013808560518x8308,"Communication, Python, Selenium",Regression_1,$84434,Transferred to DevOps dept.
+391,Lisa Mosley,Support-Tech Support,09.08.2022,dyerlaurie@woodard.com & (151)4413979,"Tally, Negotiation","FY2021, QA_V1, WestRegion",$42243,Active
+392,Gregory Johnson,HR - Manager,22/10/2023,diana98@morris-bennett.org / 0011331670458x4308,"Tally, Excel, Testing, Java","FY2021, Internal_R&D, WestRegion",$72024,Promoted last year
+393,Amanda Henson,IT & Developer,04/12/2024,john99@weber.net ; 2110685241x2700,"Tally, Testing, CRM, Selenium","Regression_1, T001, HR_Reform-2020",$74380,Active
+394,Nicole Austin,HR - Recruiter,11-Jul-23,michael59@barnes.info ; +11968149717x5284,"CRM, Communication, Excel, Selenium",FY2021,$51232,Active
+395,Tyler Jensen,Support-Helpdesk,28.11.2023,tonya95@burton.com ; 0014270244985,"Communication, CRM, Negotiation","WestRegion, FY2021, T001",$87739,
+396,Megan Harmon,Support & Tech Support,09.10.2023,jwu@gmail.com & 3515663293,"Testing, Excel",A101,$78665,Promoted last year
+397,Kevin Jones,Finance-Accountant,14-Jun-22,sandra36@andrews.com & 658.744.6098,Selenium,"B205, FY2021",$70072,
+398,Caitlyn Chandler,HR & Recruiter,2025/07/03,david66@yahoo.com ; 0652908054,"Audit, CRM","B205, A101",$83536,"Needs training, poor CRM adoption"
+399,Alice Guerra,Finance-Auditor,25-Sep-24,evansdanny@yahoo.com & 5078660848,CRM,FY2021,$56888,Transferred to DevOps dept.
+400,Timothy Lee,IT - Developer,2022/05/13,ctate@mclaughlin.net / 817.937.8493x1016,"Python, Excel, Tally","Internal_R&D, A101",$44869,Promoted last year
+401,Michelle Mcintyre,HR & Recruiter,11/04/2024,scotthall@johnson-mora.com ; +12103669289,Python,A101,$75844,Active
+402,Daniel Johnson,Sales-Executive,06.02.2023,mgraham@gmail.com ; 154.326.3581x0802,"Negotiation, Testing",B205,$70244,Active
+403,Andrew Braun,HR & Recruiter,30-05-2024,robertweaver@gmail.com / (978)6018165x876,"Java, Negotiation, Tally, CRM",WestRegion,$62058,Promoted last year
+404,Amy Quinn,Sales & Executive,06.12.2023,yanderson@johnson-maldonado.com / 9219582195,"Communication, Java, Negotiation",B205,$45487,Left in 2023#
+405,Amy Allen,IT - Tester,2021/11/22,awilliams@yahoo.com ; 0519001184,"Tally, Excel, Negotiation, CRM","B205, A101",$65824,Left in 2023#
+406,Aaron Macias,HR & Manager,2023/04/15,luis93@terry.com & (411)7395100x3989,"Selenium, Java, Negotiation, Python","Internal_R&D, FY2021, QA_V1",$41800,Active
+407,Margaret Patel,IT-DevOps,2025/04/25,debrarogers@burnett.com / (467)5058900,Audit,"QA_V1, Regression_1, B205",$42515,Transferred to DevOps dept.
+408,Jennifer Dean,Support - Helpdesk,14-07-2022,santiagobrandi@johnson-smith.com / 0012799691216x8873,"Communication, Tally, Selenium, Java",WestRegion,$63485,Transferred to DevOps dept.
+409,Gene Dennis,Finance - Accountant,17.06.2023,robyn66@king.com ; 601.587.1865,"Java, Selenium, Audit","Regression_1, HR_Reform-2020",$43475,Promoted last year
+410,Larry Cox,Support & Helpdesk,04-Nov-23,tdavis@brown.com ; 117.134.6387x3597,"Java, Python","QA_V1, Internal_R&D, WestRegion",$58690,"Needs training, poor CRM adoption"
+411,Catherine Peterson,Sales - Executive,17-Sep-20,ndavis@dyer-martin.com & 0013743358540,Python,"B205, FY2021, HR_Reform-2020",$80262,Promoted last year
+412,Jacob Evans,Support & Tech Support,05/01/2023,zmills@hotmail.com ; 2148274823,"Java, Negotiation, Excel","A101, FY2021",$75675,Active
+413,Jacqueline Owens,Support - Helpdesk,02/04/2021,juliawilson@hotmail.com / 5434343751x7000,"CRM, Tally, Audit, Communication","A101, Internal_R&D, B205",$58114,Transferred to DevOps dept.
+414,Derek Gonzalez,Finance - Auditor,2020/12/23,fishereric@holland.com ; (567)4420347x8569,"Python, Selenium, Testing",B205,$72800,"Needs training, poor CRM adoption"
+415,Sonya Oconnor,Sales & Executive,15-10-2023,mathewsmark@gmail.com / +12230253054x2741,"Negotiation, Audit, Testing","A101, QA_V1, FY2021",$81839,Transferred to DevOps dept.
+416,Bradley Schneider,Sales-Manager,2020/10/22,btucker@gmail.com / 0012800821511x403,"Python, Negotiation, Tally","WestRegion, QA_V1",$55737,Active
+417,Ashley Wolf,Sales & Manager,13/12/2020,xobrien@owens.net / 0487964479,"Tally, Testing, Audit, Selenium","A101, HR_Reform-2020",$79176,Promoted last year
+418,Rhonda Griffith,Finance & Auditor,2024/04/11,jennifer24@hotmail.com & +16107935922x686,"Selenium, Excel","B205, T001, Internal_R&D",$76429,Left in 2023#
+419,Brent Watts,IT & DevOps,11/06/2024,xsmith@perez.com & 815.890.1386x4027,"Communication, Java, CRM",QA_V1,$64941,Active
+420,James Bean,Finance & Auditor,10.10.2023,jennifer34@yahoo.com / 271.976.4463x2282,Excel,"FY2021, T001",$63555,Transferred to DevOps dept.
+421,Jonathan Steele,Finance-Accountant,2024/08/17,kimberly64@miller.com / 639.036.6157x57043,"CRM, Excel, Tally, Java","B205, T001, Internal_R&D",$53986,"Needs training, poor CRM adoption"
+422,Shawn Garcia,Finance - Accountant,08.05.2023,pottssamantha@daniels.org & (764)0420606x9271,"Tally, Communication, Excel, Audit","B205, Internal_R&D, HR_Reform-2020",$78571,Transferred to DevOps dept.
+423,Charles Rice,IT-Developer,21-02-2023,marcnewman@mcfarland-johnson.com ; 7998104248,"Java, Excel, Selenium","QA_V1, Internal_R&D",$87534,Transferred to DevOps dept.
+424,Raymond Fisher,IT & DevOps,2024/07/03,harrisonamanda@gmail.com / 9133154807,"Java, Testing, Selenium, Excel",FY2021,$40212,
+425,Christina Evans,Finance-Auditor,29-Nov-24,yhood@gmail.com & (642)2705770,Testing,Regression_1,$40661,Left in 2023#
+426,Samuel Lowe,Finance - Auditor,06.05.2025,nicholas74@gmail.com & 0011589458025x9871,"Tally, Testing, Negotiation, Communication","B205, WestRegion, FY2021",$81573,"Needs training, poor CRM adoption"
+427,Mitchell Hubbard,Finance & Auditor,02.03.2022,haroldherman@yahoo.com / (449)4498426,"Tally, Negotiation","B205, Regression_1, HR_Reform-2020",$82102,"Needs training, poor CRM adoption"
+428,Hayley Gilmore,IT - DevOps,09.02.2025,pbrown@campbell.info / 239.255.8688x019,"Selenium, Negotiation","Internal_R&D, HR_Reform-2020, B205",$75053,"Needs training, poor CRM adoption"
+429,Ronald Valdez,Finance & Auditor,17/10/2021,dixonnancy@hotmail.com & (587)2676542x92076,"Audit, CRM, Selenium",B205,$63655,Active
+430,Lawrence Osborn,HR-Recruiter,2022/07/05,lynn91@padilla-brown.com & (549)6877895x028,CRM,"T001, B205, A101",$77512,Active
+431,Sydney Weiss,Support & Tech Support,25/10/2022,washingtoneric@rivera-powell.com ; (462)9503370,"Communication, Tally, Python",HR_Reform-2020,$83777,Active
+432,Jennifer Edwards,Finance - Accountant,11-Jun-24,zoe15@gmail.com & 3475211060x817,"Audit, Excel","WestRegion, Internal_R&D",$40529,
+433,Michael Davis,Sales & Executive,2022/03/19,flynndanielle@becker-riley.com ; 5971514497,"Selenium, Java, Testing","WestRegion, Internal_R&D, B205",$62455,Promoted last year
+434,Heather Johnson,IT-DevOps,2023/06/05,marshallscott@jones.com ; (245)5227988,"Selenium, Python","HR_Reform-2020, FY2021",$57984,Transferred to DevOps dept.
+435,Dawn Ryan,Finance - Auditor,18/06/2024,powelljennifer@cisneros.com ; 4724356344x0480,"Selenium, Tally, CRM","FY2021, Internal_R&D, QA_V1",$77645,"Needs training, poor CRM adoption"
+436,Joyce White,Finance & Auditor,2024/05/02,mturner@gmail.com / 5369764985,"Python, Excel, Audit","T001, B205, HR_Reform-2020",$66338,
+437,Dawn Andrews,Finance-Accountant,30.08.2020,davisbeth@bass.com / 0017805949340x5017,"Negotiation, Python",A101,$73603,
+438,Nicholas Martin,Finance-Auditor,27.02.2025,bradmacdonald@gmail.com / 0013873112129x9883,"Communication, CRM","A101, FY2021, Regression_1",$78053,Promoted last year
+439,Robert Alvarado,Support-Tech Support,2022/02/09,mhaley@rhodes.info / 4004867019x5759,"Java, Tally, CRM","Internal_R&D, B205",$79442,Promoted last year
+440,Frank Mcbride,IT & DevOps,05-Aug-21,smithgina@hotmail.com ; 9232206047,"Communication, Java","WestRegion, Internal_R&D, B205",$68311,Promoted last year
+441,Theresa Good,HR-Manager,14/11/2021,amberfox@evans.com / 124.022.3117x22158,"Communication, Negotiation, Audit",Regression_1,$40433,Transferred to DevOps dept.
+442,Chad Miller,Sales-Manager,25.11.2024,elliottbrandi@hotmail.com & (382)4156636x872,"Python, Selenium, Java",B205,$52229,Promoted last year
+443,Michael Klein,HR & Manager,23/09/2021,cummingsedward@cooper.com & 0868022438,Communication,"Internal_R&D, Regression_1",$77156,Promoted last year
+444,Timothy Collins,Sales - Manager,2022/10/12,tmccullough@andrews.net ; 421.099.0356,"Testing, Communication, Tally","A101, Internal_R&D",$71690,Active
+445,Elizabeth Myers,HR-Manager,2024/12/09,kwilkerson@hall.com / +17545815213x9147,"Communication, CRM, Selenium",QA_V1,$63894,"Needs training, poor CRM adoption"
+446,Jacqueline Osborne,IT-Developer,2021/11/07,jerry74@yahoo.com / 0008654973,"Audit, Selenium",FY2021,$67126,
+447,Samantha Simon,HR - Manager,27-May-23,shannonalexandra@smith.com & 7734247772,"Selenium, Audit, Communication, Java",FY2021,$63772,Transferred to DevOps dept.
+448,Ryan Mccann,Finance - Auditor,19.08.2022,randy34@lewis.biz & 9959478684,CRM,"T001, WestRegion, QA_V1",$84778,
+449,Christopher Garcia,IT-Developer,2022/03/04,jessicaburnett@hotmail.com & 0017186144064x9636,"Java, CRM, Selenium","B205, HR_Reform-2020, Internal_R&D",$65585,Left in 2023#
+450,Matthew Gonzalez,Finance & Auditor,16.09.2024,lsmith@williams.com & 0019594043892,"Communication, Java",T001,$61144,Active
+451,Kenneth Dean,IT & Tester,10-Mar-24,mjones@gmail.com / 2735032658x5040,"Negotiation, Python, CRM","QA_V1, Regression_1",$71630,Promoted last year
+452,Amanda Olsen,Finance - Accountant,24/09/2020,johnchavez@yahoo.com / 3357814173x230,"Python, Audit, Java, Testing",QA_V1,$59566,Left in 2023#
+453,Michael Webster,HR & Manager,05-11-2020,ohamilton@gonzalez.biz / +10925746302x7852,"Python, Java","WestRegion, T001",$58100,Promoted last year
+454,Chris Griffin,Finance & Accountant,17-Jul-24,jaguilar@gmail.com / (902)7064753x791,Python,QA_V1,$62682,Promoted last year
+455,Anthony Everett,HR-Manager,2022/06/28,davidward@gmail.com / 5248649784x32107,Negotiation,Internal_R&D,$68478,Left in 2023#
+456,Patrick Lambert,IT - Developer,2022/11/08,xblankenship@gmail.com / 0014662868071x47846,"Excel, Communication","T001, QA_V1",$87091,Promoted last year
+457,Heather Walker,Sales-Manager,23-02-2022,ecollins@gmail.com / (114)2790991x35044,Testing,"Regression_1, B205",$48253,
+458,Sharon Butler,Sales - Executive,19-07-2020,amber23@hotmail.com & 6797200530x5509,Testing,B205,$57641,
+459,Jason Wolf,HR & Manager,15/09/2023,johnallen@gmail.com ; 723.848.0427x208,Tally,WestRegion,$61518,Promoted last year
+460,Steve Shaw,IT - Developer,29-06-2024,shardy@hernandez.info / 815.776.3639,"Excel, Java, Audit, Tally",Regression_1,$65370,Left in 2023#
+461,Robin Johnson,HR - Manager,2024/03/24,harold97@yahoo.com & +15439181090,"Audit, Communication, Python, Tally",FY2021,$50965,"Needs training, poor CRM adoption"
+462,Adam Perez,HR - Recruiter,28/06/2021,michael09@duran-curry.net ; +15796001154,"Negotiation, Java, Excel, Audit",A101,$48700,
+463,John Gonzalez,IT-Developer,04-07-2025,lisanewton@yahoo.com ; 998.219.1260x69768,"CRM, Testing, Tally",Regression_1,$84843,Transferred to DevOps dept.
+464,John Moore,Support-Tech Support,25.07.2024,schaeferjodi@yahoo.com ; (273)8856320x667,Negotiation,"Regression_1, WestRegion, T001",$52089,"Needs training, poor CRM adoption"
+465,Emily Perez,Support-Tech Support,15.04.2024,lclark@williams-jimenez.biz / 0016549515280x346,"Excel, Selenium","FY2021, B205, Internal_R&D",$78297,Left in 2023#
+466,David Smith,Support-Tech Support,10-02-2022,bwade@gmail.com ; (156)2430415x424,"CRM, Communication, Python",HR_Reform-2020,$61956,"Needs training, poor CRM adoption"
+467,Erika Parks,HR - Manager,11-01-2025,campbellangela@simmons.net / 1121084195,"Selenium, Audit, Negotiation, Java",QA_V1,$86181,
+468,John Chen,IT & Tester,2022/03/22,charlottesmith@gmail.com / 2557528189,"Java, Excel","T001, Regression_1",$45509,"Needs training, poor CRM adoption"
+469,Phillip King,HR & Recruiter,12-Sep-20,edwardbrooks@glass-mccarthy.com ; (123)7514216,"Python, Communication, Negotiation","B205, HR_Reform-2020, QA_V1",$82522,
+470,Jessica Bowman DVM,Sales-Manager,18/04/2021,ajones@james.biz / 9468274979,"Testing, Java","HR_Reform-2020, QA_V1",$59196,Active
+471,Daniel Nixon,Finance & Auditor,19-06-2025,nathanielcastro@taylor.com / 276.378.8284,"Python, CRM, Negotiation, Communication",B205,$71962,Promoted last year
+472,Terry Anderson,IT & Developer,2022/09/10,jasonhodges@williams.com / 2759655273,"Audit, Testing",HR_Reform-2020,$43957,Promoted last year
+473,Brandon Wright,IT - Developer,2022/05/30,ubaker@smith.com & 571.943.0208x5595,Selenium,QA_V1,$77540,Promoted last year
+474,Nicole Kelley,Finance & Accountant,06/04/2025,tiffanycarrillo@kramer.net ; +18269979051x9129,"Audit, Excel, Communication, Selenium","A101, FY2021",$88033,Left in 2023#
+475,Gloria Peterson,Finance & Auditor,04/02/2021,jonathansanchez@hotmail.com / 0010766134329,"Java, Selenium, Testing, Audit","HR_Reform-2020, Internal_R&D, WestRegion",$80477,"Needs training, poor CRM adoption"
+476,Daniel Garcia,Sales-Executive,22.02.2022,davischristine@hotmail.com / 0019207944238x603,"Communication, Python, CRM, Selenium","B205, A101",$81778,
+477,Calvin Goodman,HR - Manager,2021/09/16,wattsmichael@hamilton.com / 6583829490,"Excel, Selenium, Audit, Python","Regression_1, A101, FY2021",$88750,"Needs training, poor CRM adoption"
+478,Bob Nelson,IT & DevOps,26.03.2021,lgarcia@hotmail.com ; 6518120600x1307,"Python, Excel, Negotiation, Communication","T001, B205, Regression_1",$45268,"Needs training, poor CRM adoption"
+479,Stephanie Ward,IT-Tester,17-Oct-23,bellcarl@massey-hanson.com ; 7033115395,Excel,"T001, FY2021",$68037,Transferred to DevOps dept.
+480,Debra Allen,Sales - Manager,15.09.2023,deanmichael@yahoo.com / 1861269603,Testing,"QA_V1, Regression_1",$54225,Active
+481,Nicholas Rivera,Sales - Manager,09.03.2025,kathypierce@berry.com / 986.173.4438x7498,"Python, CRM",Internal_R&D,$54612,Active
+482,Lindsay Cole,Support & Helpdesk,2021/06/03,olam@yahoo.com / 865.480.8892,Tally,"WestRegion, A101",$72425,
+483,Donna Dean,HR & Manager,24-10-2022,ramirezrachel@adkins-simmons.com & 7150999919,"Excel, Java","QA_V1, Regression_1",$46602,Transferred to DevOps dept.
+484,Brenda Jackson,Finance-Auditor,25/05/2021,david60@vargas.com & 1933912464,"Java, Selenium, Communication, Audit",B205,$41324,"Needs training, poor CRM adoption"
+485,Thomas Cobb,HR-Recruiter,01/06/2024,steven46@palmer.com & 551.469.9850x960,"Python, Audit, Selenium, CRM",B205,$52446,Transferred to DevOps dept.
+486,Todd Fisher,Finance-Accountant,02-Feb-24,brandon90@blackwell.info / 5271795085,Selenium,"A101, HR_Reform-2020",$51420,Transferred to DevOps dept.
+487,Benjamin Farley,Support-Tech Support,2021/02/15,xmartin@hotmail.com & +13903303358x316,"Communication, Selenium","Internal_R&D, Regression_1, T001",$70930,
+488,Jessica Bradley,Support - Helpdesk,2021/08/05,wsawyer@yahoo.com ; (570)9996209,"Tally, CRM, Excel","WestRegion, FY2021",$52878,
+489,Christopher Alexander,IT & Tester,16-07-2024,inguyen@gmail.com & 0015281407288x9822,"Selenium, Tally, Audit","T001, B205, WestRegion",$57521,Promoted last year
+490,Andrew Vincent,HR & Manager,10-Nov-21,ulewis@yahoo.com & 315.253.8013x3394,"Selenium, Negotiation",T001,$79602,Left in 2023#
+491,Harold Valencia,Finance - Accountant,13-09-2021,fcohen@johnson.com / 381.078.5489,"Communication, Testing",B205,$58977,Active
+492,Robert Lang,HR & Recruiter,28/01/2021,imiller@gmail.com & (894)7852756x3614,"CRM, Audit, Tally",A101,$79576,Left in 2023#
+493,Edward Knight,HR & Manager,29/11/2022,austintucker@decker.com / +14837240909x5095,"Java, CRM, Testing, Negotiation","HR_Reform-2020, Internal_R&D",$70026,"Needs training, poor CRM adoption"
+494,Daniel Edwards,Support-Helpdesk,28/03/2024,cjackson@yahoo.com / (338)0661642x6306,"Negotiation, Tally, Java, Communication",A101,$49114,Promoted last year
+495,Andrew Johnson,Support - Helpdesk,28-04-2023,william77@gmail.com & 901.888.1497x9458,"Negotiation, Java, Audit",WestRegion,$86335,Transferred to DevOps dept.
+496,Lisa Bruce,HR & Recruiter,17-05-2024,jessica72@yahoo.com & 0011138918599x788,"Excel, Testing, Communication, CRM",WestRegion,$81393,Active
+497,Stephanie Reese,Support - Tech Support,15-Jul-22,kelseywilliams@hotmail.com / (330)6352611x28452,"Excel, CRM, Python, Tally","FY2021, A101, Regression_1",$80827,Promoted last year
+498,Jennifer Bell,HR-Manager,05.02.2022,nduncan@bates-austin.com ; 0011478549738x40214,"Negotiation, Selenium",T001,$52081,Transferred to DevOps dept.
+499,Lacey Cordova,Support & Tech Support,21.04.2024,morrisonjoyce@hotmail.com / +19972149544,"Selenium, CRM, Negotiation","Regression_1, QA_V1",$85721,Transferred to DevOps dept.
+500,Brittany Goodwin,IT - Developer,04-09-2020,theodoreperry@yahoo.com / 7588428673x939,"Tally, CRM, Excel, Communication","FY2021, T001, Internal_R&D",$70934,
